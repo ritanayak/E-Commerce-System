@@ -1,0 +1,21 @@
+{
+  "name": "e-commerce-system",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "description": "Project Reflection",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "types": "./dist/main.d.ts"
+}

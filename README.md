@@ -1,0 +1,10 @@
+Project Reflection
+------------------
+
+In this project, I implemented a TypeScript-based product management system that interacts with the Dummy JSON Products API. Leveraging TypeScript allowed me to enforce strong typing throughout the application, improving code reliability and maintainability. I defined classes with explicit types for properties and methods, ensuring that all operations on product data were type-safe. The Product class exemplifies object-oriented programming (OOP) principles, encapsulating product properties and behaviors such as calculating discounts and taxes, and displaying detailed information. Methods like displayDetails() and getPriceWithDiscount() promote encapsulation and reusability.
+
+One of the primary challenges I faced was managing the ES module system in Node.js while using TypeScript. Initially, importing .ts files directly led to compilation errors, and top-level await usage was restricted in CommonJS modules. To overcome this, I configured the TypeScript compiler with module: "Node20" and target: "ES2020", enabling native ES module support and top-level await. Adjusting import paths to reference .js files after compilation resolved module resolution issues.
+
+Asynchronous operations were handled using async/await to fetch product data from the API. I implemented a dedicated fetchProducts() function that returns a promise, ensuring the main application could wait for data before proceeding. Error management was implemented through a custom ApiError class and a handleError() utility. API call errors, network failures, and unexpected exceptions are gracefully caught and logged, preventing runtime crashes and providing clear debugging information.
+
+Overall, this project reinforced the importance of combining TypeScript features with OOP principles to produce maintainable, readable, and robust code. By addressing asynchronous behavior and structured error handling, the application can reliably fetch, process, and display product information while providing meaningful feedback in case of failures. This approach mirrors real-world development best practices for building scalable and resilient applications.
